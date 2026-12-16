@@ -50,7 +50,7 @@ Some of them a true and can be proven by evidence, others cannot.
 
 * You are under constant surveillance, whether you're interesting or not. Every single app tracks you. You have a listening device in your pocket right now. Every transaction, every store you go to. Companies like Palantair are tracking you from the moment you're born to the moment you die. All to build a profile on you to better advertise, or blackmail you.
 
-* There are terrors that governments have access that are beyond your nightmares. You only know about things in the public record, there are things out there will haunt you.
+* There are terrors that governments have access that are beyond your nightmares. You only know about things in the public record, there are likely things out there will haunt you.
 
 With all of this being said, naiviete is just as bad as skepticism in the way that both enable a lack of effort towards fighting the fight, regardless of whether or not you'll win. I always thing about this guy who when asked "*what's the point of recyling / consuming less when companies will still polute etc etc*" he basically responded by using virtue ethics to justify that whether or not companies / other people will polute the environment, the morally right thing to do is try for the sake of trying.
 
