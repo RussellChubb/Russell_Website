@@ -12,12 +12,10 @@
 
 6) Fix bug where UK residents can't see certain images (*a few of them are in the about page*) due to them being in the UK
 
-7) Update the about section of my website to reflect my new living situation.
+7) ~~Update the about section of my website to reflect my new living situation.~~
 
 8) Create recipe content
 
 9) Build out that section in my about section for what I did at Meridian, it feels kind of light.
 
-10) ~~CREATE CHRISTMAS MODE RUSSELL! - 🎄🎅~~
-
-11) Seems to be some kind of buggy behaviour around the England Travel Journal, with certain images not rendering in, and instead falling back to the alt-text.
+10) Seems to be some kind of buggy behaviour around the England Travel Journal, with certain images not rendering in, and instead falling back to the alt-text.
