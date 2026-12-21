@@ -1,6 +1,6 @@
 ---
-title: "England 🏴󠁧󠁢󠁥󠁮󠁧󠁿"
-description: "Travel Journal for England 🏴󠁧󠁢󠁥󠁮󠁧󠁿"
+title: "United Kingdom 🇬🇧"
+description: "Travel Journal for the UK 🇬🇧"
 summary: "Ever wanted to know what Olivia and I got up to while we ventured around England? - Look no further mate!"
 series: ["Travel Journal"]
 series_order: 1
