@@ -26,6 +26,15 @@
 
   {{< timeline >}}
 
+  {{< timelineItem icon="star" header="Optima Partners (Contracted to The AA)" badge="Oct 2026 - Present" subheader="Core Data Engineer — Edinburgh, Scotland" >}}
+  <ul>
+    <li>Delivered data engineering and management reporting across three active AA initiatives (Car Care, Vehicle Insurance Checks, and Digital Waste)</li>
+    <li>Developed pipelines to ingest and transform Motor Insurers' Bureau (MIB) insurance-status data from Azure Landing Zones into Databricks, using a medallion architecture to publish gold tables; designed and developed Power BI reporting on the gold-layer data to support uninsured-vehicle detection, operational decisions, and contractual reporting</li>
+    <li>Designed data architecture and models for the digitisation of AA waste management, supporting the move from paper-based processes and disconnected databases to a central solution and stronger triple-bottom-line reporting</li>
+    <li>Developed a dbt-based medallion architecture to transform Dynamics 365 data into production-ready gold tables; developed and maintained Power BI reporting serving 158 unique users and recording 13,983 total visits across the reporting suite.</li>
+  </ul>
+  {{< /timelineItem >}}
+
   {{< timelineItem icon="star" header="Meridian" badge="Aug 2024 - May 2026" subheader="Data Analyst" >}}
   <ul>
     <li>Developed and maintained data pipelines, analytical models and dashboards spanning data-categories such as P&L, emissions, engineering/PI, to support decision-making across the Generation Business Unit</li>
